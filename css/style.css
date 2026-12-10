@@ -1,6 +1,9 @@
 /* ===== UNIVERAL RULES ===== */
 *{box-sizing: border-box;}
 *:focus-visible
+.container {max-width: 1100px;
+margin: 0 auto;
+padding: 0 1.5rem 2rem;}
 
 
 /* ===== CUSTOM PROPERTIES ===== */
