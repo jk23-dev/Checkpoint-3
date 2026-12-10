@@ -1,9 +1,12 @@
 /* ===== UNIVERAL RULES ===== */
 *{box-sizing: border-box;}
+*:focus-visible
 
 
 /* ===== CUSTOM PROPERTIES ===== */
 :root {
     --font-heading: "Playfair Display", Georgia, Sans-serif;
     --font-body: "Open Sans", Arial, Sans-serif;
+    --color-bg: #FFE4A8;
+    --color-text: #473100;
 }
