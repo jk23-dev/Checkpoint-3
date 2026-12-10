@@ -10,3 +10,10 @@
     --color-bg: #FFE4A8;
     --color-text: #473100;
 }
+
+/* ===== BASE ELEMENTS ===== */
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    
+}
