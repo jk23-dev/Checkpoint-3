@@ -1,3 +1,9 @@
 /* ===== UNIVERAL RULES ===== */
 *{box-sizing: border-box;}
 
+
+/* ===== CUSTOM PROPERTIES ===== */
+:root {
+    --font-heading: "Playfair Display", Georgia, Sans-serif;
+    --font-body: "Open Sans", Arial, Sans-serif;
+}
