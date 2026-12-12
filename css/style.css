@@ -3,7 +3,7 @@
 *:focus-visible
 .container {max-width: 1100px;
 margin: 0 auto;
-padding: 0 1.5rem 2rem;}
+padding: 0 1.5rem;}
 
 
 /* ===== CUSTOM PROPERTIES ===== */
@@ -26,6 +26,29 @@ padding: 0 1.5rem 2rem;}
     z-index: 999;
 }
 .skip-link:focus-visible { top: 0; outline-color: #000000; }
+nav ul{
+    display:flex;
+    list-style:none;
+    padding: 0; margin: 0;
+    gap: 0.25rem;
+}
+nav a {
+    display: block;
+    padding: 0.75rem 1.25rem;
+    color: var(--color-text);
+    text-decoration:none;
+    font-weight: 500;
+}
+nav a:hover,
+nav a:focus-visible {
+    background-color: var(--color-background);
+}
+
+/* ===== LINKS ===== */
+a:link {}
+a:visited {}
+a:hover,
+a:focus-visible {}
 
 /* ===== BASE ELEMENTS ===== */
 body {
@@ -41,3 +64,7 @@ h2 {font-size: 1.8rem; font-weight: 600; line-height: 1.3;}
 h3 {font-size: 1.3rem; font-weight: 600; line-height: 1.4;}
 p {font-size: 1rem; margin-bottom: 1rem;}
 small {font-size: 0.875rem; color: var(--color-text);}
+
+/* =====FORM===== */
+
+/* =====FOOTER===== */
