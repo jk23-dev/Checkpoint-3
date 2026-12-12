@@ -66,5 +66,5 @@ p {font-size: 1rem; margin-bottom: 1rem;}
 small {font-size: 0.875rem; color: var(--color-text);}
 
 /* =====FORM===== */
-
+form {border: 2px solid #473100; border-radius: 8px; padding: 1.5rem;}
 /* =====FOOTER===== */
