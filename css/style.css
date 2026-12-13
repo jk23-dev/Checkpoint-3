@@ -11,9 +11,12 @@ padding: 0 1.5rem;}
 :root {
     --font-heading: "Playfair Display", Georgia, Sans-serif;
     --font-body: "Open Sans", Arial, Sans-serif;
-    --color-background: #ffffff;
+    --color-background: #ffe4a8;
     --color-text: #473100;
     --color-highlight: #854000;
+    --color-primary: #564d0f;
+    --color-secondary: #713802;
+    --color-accent: #ffffff;
 }
 
 /* ===== NAVIGATION ===== */
