@@ -10,8 +10,9 @@ padding: 0 1.5rem;}
 :root {
     --font-heading: "Playfair Display", Georgia, Sans-serif;
     --font-body: "Open Sans", Arial, Sans-serif;
-    --color-background: #ffe4A8;
+    --color-background: #ffffff;
     --color-text: #473100;
+    --color-highlight: #854000;
 }
 
 /* ===== NAVIGATION ===== */
@@ -27,8 +28,8 @@ padding: 0 1.5rem;}
 }
 .skip-link:focus-visible { top: 0; outline-color: #000000; }
 nav ul{
-    display:flex;
-    list-style:none;
+    display: flex;
+    list-style: none;
     padding: 0; margin: 0;
     gap: 0.25rem;
 }
@@ -36,13 +37,14 @@ nav a {
     display: block;
     padding: 0.75rem 1.25rem;
     color: var(--color-text);
-    text-decoration:none;
+    text-decoration: none;
     font-weight: 500;
 }
 nav a:hover,
 nav a:focus-visible {
     background-color: var(--color-background);
 }
+nav a[aria-current="page"] { border-bottom: 3px solid var(--color-highlight);}
 
 /* ===== LINKS ===== */
 a:link {}
