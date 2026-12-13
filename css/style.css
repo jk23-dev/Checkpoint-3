@@ -15,7 +15,7 @@ padding: 0 1.5rem;}
     --color-text: #473100;
     --color-highlight: #854000;
     --color-primary: #564d0f;
-    --color-secondary: #713802;
+    --color-secondary: #d8c2ad;
     --color-accent: #ffffff;
 }
 
@@ -46,7 +46,7 @@ nav a {
 }
 nav a:hover,
 nav a:focus-visible {
-    background-color: var(--color-background);
+    background-color: var(--color-accent);
 }
 nav a[aria-current="page"] { border-bottom: 3px solid var(--color-highlight);}
 
