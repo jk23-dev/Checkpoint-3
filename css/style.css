@@ -90,7 +90,7 @@ td {padding: 3px;}
 /* ===== GALLERY ===== */
 .gallery {display:flex;
 flex-wrap: wrap;}
-.gallery figure {margin: 3px; border: 2px solid #000000; width: auto;}
+.gallery figure {margin: 3px; border: 2px solid #000000; width: auto; text-align: center;}
 
 /* =====FORM===== */
 form{
