@@ -11,12 +11,12 @@ padding: 0 1.5rem;}
 :root {
     --font-heading: "Playfair Display", Georgia, Sans-serif;
     --font-body: "Open Sans", Arial, Sans-serif;
-    --color-background: #ffe4a8;
-    --color-text: #473100;
-    --color-highlight: #854000;
-    --color-primary: #564d0f;
-    --color-secondary: #d8c2ad;
-    --color-accent: #ffffff;
+    --color-background: #ffffff;
+    --color-text: #;
+    --color-highlight: #;
+    --color-primary: #;
+    --color-secondary: #;
+    --color-accent: ;
 }
 
 /* ===== NAVIGATION ===== */
@@ -30,7 +30,7 @@ padding: 0 1.5rem;}
     text-decoration: none;
     z-index: 999;
 }
-.skip-link:focus-visible { top: 0; outline-color: #000000; }
+.skip-link:focus-visible { top: 0; outline-color: ; }
 nav ul{
     display: flex;
     list-style: none;
@@ -40,13 +40,13 @@ nav ul{
 nav a {
     display: block;
     padding: 0.75rem 1.25rem;
-    color: var(--color-text);
+    color: ;
     text-decoration: none;
     font-weight: 500;
 }
 nav a:hover,
 nav a:focus-visible {
-    background-color: var(--color-accent);
+    background-color: ;
 }
 nav a[aria-current="page"] { border-bottom: 3px solid var(--color-highlight);}
 
@@ -71,10 +71,10 @@ h3 {font-size: 1.3rem; font-weight: 600; line-height: 1.4;}
 p {font-size: 1rem; margin-bottom: 1rem;}
 small {font-size: 0.875rem; color: var(--color-text);}
 header {
-    background-color: #ffe4a8;
+    background-color: var(--color-secondary);
 
 }
 
 /* =====FORM===== */
-form {border: 2px solid #473100; border-radius: 8px; padding: 1.5rem;}
+form {border: 2px solid ; border-radius: 8px; padding: 1.5rem;}
 /* =====FOOTER===== */
