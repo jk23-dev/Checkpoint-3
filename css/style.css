@@ -101,7 +101,7 @@ form{
     gap: 1rem;
     max-width: 36rem;
 }
-input:focus, textarea:focus, select:focus {outline:none}
+input:focus, textarea:focus, select:focus {outline: none;}
 
 input, textarea, select {
     font-family: inherit;
