@@ -89,6 +89,8 @@ flex-wrap: wrap;}
 .gallery figure {margin: 3px; border: 2px solid #000000; width: auto;}
 
 /* =====FORM===== */
+input:focus, textarea:focus, select:focus {outline:none}
+
 input, textarea, select {
     font-family: inherit;
     font-size: 1rem;
@@ -99,8 +101,8 @@ input, textarea, select {
     background-color: #fff;
     color: inherit;
 }
-textarea {resize: vertical;
-}
+textarea {resize: vertical;}
+
 /* =====FOOTER===== */
 .footer {background-color: ;
 color: ;
