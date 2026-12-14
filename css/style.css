@@ -80,6 +80,7 @@ table, th, td {border-collapse: collapse;
 border: 2px solid;
 width: auto;
 height: auto;}
+td {padding: 3px;}
 
 /* ===== GALLERY ===== */
 .gallery {display:flex;
