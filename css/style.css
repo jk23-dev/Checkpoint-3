@@ -75,12 +75,12 @@ header {
     font-weight: 700;
 
 }
-img {max-width: 100%; height: auto;}
+img {max-width: 100%; height: auto; center-align;}
 li {line-height: 1.8;}
 ul {padding-left: 1.5rem;}
 
-#hero { background-color: #ff765550; border-radius: 8px;}
-#intro { background-color: #ff765550; border-radius: 8px;}
+#hero { background-color: #ff765550; border-radius: 8px; text-align: center;}
+#intro { background-color: #ff765550; border-radius: 8px; text-align: center;}
 
 /* ===== TABLES ===== */
 table, th, td {border-collapse: collapse;
