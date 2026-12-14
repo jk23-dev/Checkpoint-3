@@ -14,7 +14,7 @@ padding: 0 1.5rem;}
     --color-background: #f2f0ef;
     --color-text: #221800;
     --color-highlight: #5b1708;
-    --color-primary: #990000;
+    --color-primary: #b30000;
     --color-secondary: #ff7655;
     --color-accent: ;
 }
@@ -101,7 +101,7 @@ form{
     gap: 1rem;
     max-width: 36rem;
 }
-
+input:focus, textarea:focus, select:focus {outline: none;}
 
 input, textarea, select {
     font-family: inherit;
