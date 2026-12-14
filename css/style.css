@@ -75,6 +75,11 @@ header {
 
 }
 
+/* ===== GALLERY ===== */
+.gallery {display:flex;
+flex-wrap: wrap;}
+.gallery figure {margin: 3px; border: 2px solid #000000; width: auto;}
+
 /* =====FORM===== */
 form {border: 2px solid ; border-radius: 8px; padding: 1.5rem;}
 /* =====FOOTER===== */
